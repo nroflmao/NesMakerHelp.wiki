@@ -17,6 +17,8 @@
 ## 6: Select Project...Info and the check the box to "Skip Start Screen"
 ![image](https://user-images.githubusercontent.com/19954754/48984701-3c928f80-f0cd-11e8-8d2c-f72c59ae306f.png)
 
+## 7: Test the game.  Select Test...Export & Test
+![image](https://user-images.githubusercontent.com/19954754/48984714-6c419780-f0cd-11e8-9a2b-1a3361c2bbe5.png)
 
 
 
