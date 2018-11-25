@@ -15,4 +15,11 @@
 ## 6: Click the "Player" title under "Game Objects" in the left pane.  Click "Manage Animations" and add idle Animations for Down, Up, Right, Left as shown:
 ![image](https://user-images.githubusercontent.com/19954754/48985113-731ed900-f0d2-11e8-8633-2df5ee596dae.png)
 
+## 7: Select the "IdleDown" from the pull-down menu and make your player look like the IdleDown position.  Use the Width and Height to make the player size bigger.  
+![image](https://user-images.githubusercontent.com/19954754/48985161-ec1e3080-f0d2-11e8-85ec-85ceb3db9965.png)
+
+## 8: Repeat for other Idle positions.  Utilize the Copy Frame, Paste Frame, and Flip Frame to cover mirror image frames (i.e. left and right idle).
+![image](https://user-images.githubusercontent.com/19954754/48985220-546d1200-f0d3-11e8-9303-b91d40b7b162.png)
+
+## 9: Repeat for Walk, Attack, and Victory.  Add additional frames to cover animations.
 
