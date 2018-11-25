@@ -17,6 +17,18 @@
 ### _Using the toolStrip button you can copy (Ctrl-C) and paste (Ctrl-V) tiles (based on which grid is selected).  Use "Ctrl-Shift-V" to paste the tile in whatever grid location you last clicked on_  
 ![image](https://user-images.githubusercontent.com/19954754/48982843-c8002680-f0b5-11e8-974f-4f9d50add7b4.png)
 
+## 3: Importing Graphic Assets to create tiles
+### 3.A: Click the Open Folder Icon on Pixel Editor and Navigate to the Graphic Asset .bmp
+### _Example shown uses assets from BetaAssets folder_
+![image](https://user-images.githubusercontent.com/19954754/48982975-28439800-f0b7-11e8-91a0-82e439de36f1.png)
+### 3.B: Use the Selection tool or toolStrip button to copy the tile 
+![image](https://user-images.githubusercontent.com/19954754/48982994-7d7fa980-f0b7-11e8-8004-af0cf2f35c58.png)
+### 3.C: Use the Open Folder Icon to open your current Tileset back into the Pixel Editor
+### _Example shown loads BckCHR_00.bmp_
+### 3.D: Use Ctrl-V or Ctrl-Shift-V to paste the tile into the appropriate location:
+![image](https://user-images.githubusercontent.com/19954754/48983034-f4b53d80-f0b7-11e8-9688-a7d3dd7afafa.png)
+
+
 
 
 
