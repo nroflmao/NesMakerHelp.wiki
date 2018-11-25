@@ -1,4 +1,28 @@
-## Using the Pixel Editor
+
+## 1: Load the First Background Tiles for your project 
+### _(Click Folder Icon on Pixel Editor Menu and select BckCHR_00.bmp)_
+![image](https://user-images.githubusercontent.com/19954754/48982680-be75bf00-f0b3-11e8-84a8-b954d723c7a0.png)
+
+### 1.A: Grids can be turned on using the icons on top.  In General, Grid 16 is used for tiles, Grid 8 is used for sprites, and the full pixel grid can also be turned on if needed.  
+![image](https://user-images.githubusercontent.com/19954754/48982707-1b717500-f0b4-11e8-95a7-ec065db00883.png)
+### 1.B: Use the icons shown below to switch between true RGB and your palette RGB.
+![image](https://user-images.githubusercontent.com/19954754/48982747-8fac1880-f0b4-11e8-9c01-ef92418ee720.png)
+### 1.C: To erase and restart on your tileset, use the menu (Pixel Editor...New BMP...) to start a clean tileset and save over the top of the previous one.
+
+## 2: Draw your tileset using the Drawing Tools
+### _Example shown uses rectangle tool to draw a green rectangle with settings shown circled below_
+![image](https://user-images.githubusercontent.com/19954754/48982778-0ea15100-f0b5-11e8-86eb-709fbb665292.png)
+### _Example shown below uses pencil tool to pattern the rectangle with settings circled_
+![image](https://user-images.githubusercontent.com/19954754/48982806-617b0880-f0b5-11e8-868f-2c6a0e578b69.png)
+### _Using the toolStrip button you can copy (Ctrl-C) and paste (Ctrl-V) tiles (based on which grid is selected).  Use "Ctrl-Shift-V" to paste the tile in whatever grid location you last clicked on_  
+![image](https://user-images.githubusercontent.com/19954754/48982843-c8002680-f0b5-11e8-974f-4f9d50add7b4.png)
+
+
+
+
+
+
+
 
 **From Dirk at NesMaker forum:**
 > To be able to create your game elements Player, Tiles, Monsters, ... you must first modify the tilesets, images (bmp) containing the graphics that will be used for your game elements (currently they are empty). To create / edit these tilesets, we will open the "Pixel Editor".
@@ -9,6 +33,7 @@
 >   ![image](https://user-images.githubusercontent.com/19954754/48982636-24ae1200-f0b3-11e8-9dd0-297742f56c48.png)  
 > The tilesets for the NES are represented by 4 indexed colors (represented by black, red, green, blue, which I will call "RGB" throughout this tutorial), each character, monster, tree, stone, soil, ... must be registered with these 4 colors in the tileset BMP files, otherwise it will not work. We will have to draw/modify the colors of our images so that there are only these 4 colors.
 > For ease of use, the Pixel Editor allows you to switch between "RGB color" and "color of the selected palette" by clicking the buttons on the toolbar.  
+
 
 
 
