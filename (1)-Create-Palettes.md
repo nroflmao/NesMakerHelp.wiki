@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/19954754/48982348-57560b80-f0af-11e8-8ac4-bace4f9bce03.png)
 
 ## 3: Change first color in Grassland Palette to Black (Right-Click on first column color to bring up Color Changer Dialog)
-### _Click on the black color and all colors in the first column should change to black for both Night and Day Palette_
+### _Click on the black color and first four colors in the first column should change to black for the Day Palette.  Repeat to change for the Night Palette_
 
 **From Dirk in NESmaker Forum:**
 > Each element of the game can be associated with 2 palettes (except the Tiles who have 4). Each palette contains 3 colors + 1 color common to all palettes, which is used for the transparency of the sprites and is also the basic color of the screens. By default, we use black as base color, but we can choose any color we want (in Super Mario 1, the base color is blue).
