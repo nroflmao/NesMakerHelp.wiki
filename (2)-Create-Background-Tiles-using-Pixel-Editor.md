@@ -69,6 +69,15 @@
 ### 6.E: Open the new BMP in the Pixel Editor in NESmaker.  Turn on the 16-pixel grid as shown. 
 ![image](https://user-images.githubusercontent.com/19954754/48983779-22eb4b00-f0c1-11e8-9bec-317acc1c3786.png)
 
+## 7: Re-color the tiles with your own palette.
+### 7.A: Copy and paste the tiles you want into your own tileset and re-color using your palettes.  Use the "Show Bad Pixels" to ensure all pixels are valid.
+![image](https://user-images.githubusercontent.com/19954754/48983819-c3da0600-f0c1-11e8-8427-5f72e9db9f60.png)
+![image](https://user-images.githubusercontent.com/19954754/48983843-f08e1d80-f0c1-11e8-956f-232c13773dfd.png)
+### 7.B: Save over the existing Background Tileset BckCHR_00.bmp
+
+
+
+
 
 
 
