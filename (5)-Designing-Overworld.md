@@ -19,6 +19,9 @@
 
 ## 7: Test the game.  Select Test...Export & Test
 ![image](https://user-images.githubusercontent.com/19954754/48984714-6c419780-f0cd-11e8-9a2b-1a3361c2bbe5.png)
+### 7.A: _The game should load in FCEUX and music should play:
+![image](https://user-images.githubusercontent.com/19954754/48984751-cb9fa780-f0cd-11e8-9a35-82452c5f0590.png)
+
 
 
 
