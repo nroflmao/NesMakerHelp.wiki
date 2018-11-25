@@ -37,5 +37,8 @@
 ### 10.4: Edit the Bounding Box tab as shown (drag in sprite area to create the bounding box)
 ![image](https://user-images.githubusercontent.com/19954754/48985607-3a353300-f0d7-11e8-8904-d8b1357edb04.png)
 
+## 11: Selecting "Export & Test" should generate the Player (can't move) in the overworld:
+![image](https://user-images.githubusercontent.com/19954754/48985688-18887b80-f0d8-11e8-9e65-164361e760c3.png)
+
 
 
