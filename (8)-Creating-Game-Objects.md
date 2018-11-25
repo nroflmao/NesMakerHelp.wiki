@@ -24,5 +24,16 @@
 ## 9: Repeat for Walk, Attack, and Victory.  Add additional frames to cover animations.
 ![image](https://user-images.githubusercontent.com/19954754/48985416-43250500-f0d5-11e8-888b-4d11c25f11d4.png)
 
+## 10: Click on "Object Details" and edit the "Monster Animation Info" Dialog to create and assign animation types for each of the defined animations.  
+![image](https://user-images.githubusercontent.com/19954754/48985465-cf372c80-f0d5-11e8-93f5-c8b68c7da983.png)
+### 10.1: Edit the Details tab as shown:
+![image](https://user-images.githubusercontent.com/19954754/48985518-51bfec00-f0d6-11e8-8155-3822b42cf910.png)
+### 10.2: Edit the Actions tab as shown for each Action Step.  Note these are specific to the Adventure Module so must be followed exactly:
+![image](https://user-images.githubusercontent.com/19954754/48985557-ad8a7500-f0d6-11e8-99d1-19bb1de57406.png)
+![image](https://user-images.githubusercontent.com/19954754/48985580-df9bd700-f0d6-11e8-943f-fe44e2f65f98.png)
+![image](https://user-images.githubusercontent.com/19954754/48985589-fb06e200-f0d6-11e8-940c-6d017a3e6b90.png)
+![image](https://user-images.githubusercontent.com/19954754/48985592-0b1ec180-f0d7-11e8-82aa-c2058ffae52f.png)
+![image](https://user-images.githubusercontent.com/19954754/48985607-3a353300-f0d7-11e8-8904-d8b1357edb04.png)
+
 
 
