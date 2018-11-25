@@ -20,6 +20,19 @@
 
 ![image](https://user-images.githubusercontent.com/19954754/48982388-b9167580-f0af-11e8-8f11-365794540412.png)  
 
+### 3.A: Assign some new colors to the first Palette 
+### _Example shows adding some greens and a brown to first row_
+![image](https://user-images.githubusercontent.com/19954754/48982456-cd0ea700-f0b0-11e8-8401-11661a8561ba.png)
+
+## 4: Assign the Palette to the Palette Group (Right-Click on Palette...Assign to Group...Select Palette Group)
+### _Example shows assigning the Grassland Palette to the Overworld Palette Group_
+![image](https://user-images.githubusercontent.com/19954754/48982477-16f78d00-f0b1-11e8-8377-879b1bbc247b.png)
+
+### 4.A: Check that the Palette shows up in the assigned Palette Group
+### _Example shows Grassland appears under the Overworld Palette Group_
+![image](https://user-images.githubusercontent.com/19954754/48982484-342c5b80-f0b1-11e8-86c2-7bf64bdb31e2.png)
+
+
 
 
 
