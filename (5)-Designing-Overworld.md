@@ -5,4 +5,10 @@
 ![image](https://user-images.githubusercontent.com/19954754/48984432-81b4c280-f0c9-11e8-8e38-5248b06cd882.png)
 ![image](https://user-images.githubusercontent.com/19954754/48984536-b412ef80-f0ca-11e8-9610-b325ff77cea6.png)
 
+## 3: Refer to the HUD Design page for setting up your first HUD at this time
+![image](https://user-images.githubusercontent.com/19954754/48984624-f38e0b80-f0cb-11e8-95cc-a671d452e2a1.png)
+
+
+
+
 
