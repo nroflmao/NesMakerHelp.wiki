@@ -28,6 +28,20 @@
 ### 3.D: Use Ctrl-V or Ctrl-Shift-V to paste the tile into the appropriate location:
 ![image](https://user-images.githubusercontent.com/19954754/48983034-f4b53d80-f0b7-11e8-9688-a7d3dd7afafa.png)
 
+## 4: Re-Coloring imported graphics
+### 4.A: Click on the RGB icon in Pixel Editor should show the imported graphic asset switch to Red Green Blue colors.  If not, then the image needs to be re-colored to RGB (Clicking on the Bad Pixels icon will also show this)
+![image](https://user-images.githubusercontent.com/19954754/48983090-7e650b00-f0b8-11e8-8ad6-9ede964368a6.png)
+### 4.B: Use the colors on the sub-palettes and the Global Color Change tool to re-color the asset to use one of the 4-color palettes on the left.  Use the "Show Bad Pixels" to confirm colors are valid (the tile should turn black if all colors are good)  
+_Example shown uses Sub 2 Palette and adds new colors to color the brick light and dark gray_
+![image](https://user-images.githubusercontent.com/19954754/48983142-588c3600-f0b9-11e8-9338-98700d31f7f3.png)
+
+## 5: Save changes using the disk icon.  The tileset BMP should be updated with your changes (in original RGB colors)
+
+
+
+
+
+
 
 
 
