@@ -1,5 +1,5 @@
 
-## 1: Load the First Background Tiles for your project 
+## 1: Click on Pixel Editor and Load the First Background Tiles for your project 
 ### _(Click Folder Icon on Pixel Editor Menu and select BckCHR_00.bmp)_
 ![image](https://user-images.githubusercontent.com/19954754/48982680-be75bf00-f0b3-11e8-84a8-b954d723c7a0.png)
 
