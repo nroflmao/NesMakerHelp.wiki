@@ -8,6 +8,19 @@
 ## 3: Refer to the HUD Design page for setting up your first HUD at this time
 ![image](https://user-images.githubusercontent.com/19954754/48984624-f38e0b80-f0cb-11e8-95cc-a671d452e2a1.png)
 
+## 4: Refer to Adding Sound for adding sound.  The module can't compile without the default sound/music list as the adventure module is hardcoded to look for these sound names.  
+![image](https://user-images.githubusercontent.com/19954754/48984672-c130de00-f0cc-11e8-84bd-1420a6176ed2.png)
+
+## 5: Return to the Overworld Start Screen and Right-Click...Place Player
+![image](https://user-images.githubusercontent.com/19954754/48984691-1a007680-f0cd-11e8-9802-1850c365edb8.png)
+
+## 6: Select Project...Info and the check the box to "Skip Start Screen"
+![image](https://user-images.githubusercontent.com/19954754/48984701-3c928f80-f0cd-11e8-8d2c-f72c59ae306f.png)
+
+
+
+
+
 
 
 
