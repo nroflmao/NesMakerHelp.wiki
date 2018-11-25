@@ -22,4 +22,7 @@
 ![image](https://user-images.githubusercontent.com/19954754/48985220-546d1200-f0d3-11e8-9303-b91d40b7b162.png)
 
 ## 9: Repeat for Walk, Attack, and Victory.  Add additional frames to cover animations.
+![image](https://user-images.githubusercontent.com/19954754/48985416-43250500-f0d5-11e8-888b-4d11c25f11d4.png)
+
+
 
