@@ -7,7 +7,7 @@
 
 ## 2: Set up FCEUX as your emulator (Project...Project Settings)
 ### _Note: must download & install FCEUX first_
-![image](https://user-images.githubusercontent.com/19954754/48982150-7a32f080-f0ac-11e8-82d5-a047bc1ed41e.png)
+![image](https://user-images.githubusercontent.com/19954754/48984740-aca11580-f0cd-11e8-9ecb-6799e03b3ec7.png)
 
 ## 3: Save project (File...Save) in the Projects Folder of nesmaker install
 
