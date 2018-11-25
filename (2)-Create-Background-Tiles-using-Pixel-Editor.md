@@ -46,14 +46,33 @@
 ### 4.A: Click on the RGB icon in Pixel Editor should show the imported graphic asset switch to Red Green Blue colors.  If not, then the image needs to be re-colored to RGB (Clicking on the Bad Pixels icon will also show this)
 ![image](https://user-images.githubusercontent.com/19954754/48983090-7e650b00-f0b8-11e8-8ad6-9ede964368a6.png)
 ### 4.B: Use the colors on the sub-palettes and the Global Color Change tool to re-color the asset to use one of the 4-color palettes on the left.  Use the "Show Bad Pixels" to confirm colors are valid (the tile should turn black if all colors are good)  
-_Example shown uses Sub 2 Palette and adds new colors to color the brick light and dark gray_
+### _Example shown uses Sub 2 Palette and adds new colors to color the brick light and dark gray_
 ![image](https://user-images.githubusercontent.com/19954754/48983142-588c3600-f0b9-11e8-9338-98700d31f7f3.png)
 
 ## 5: Save changes using the disk icon.  The tileset BMP should be updated with your changes (in original RGB colors)
 
 ## 6: Taking your graphic assets from an existing NES game using FCUEX
 ### 6.A: Launch FCEUX and open the NES rom (Zelda used as an example below)
-### 6.B: Select from Debugger Menu the "PPU Viewer" 
+### 6.B: Select from Debugger Menu the "PPU Viewer" to show the tileset. Clicking on the tileset changes the Palette.
+![image](https://user-images.githubusercontent.com/19954754/48983347-bde12680-f0bb-11e8-9d0d-cb4442d56cb1.png)
+### 6.C: Using the Snipping Tool take a snip of the PPU Viewer screen and take a snip of the tileset.  It doesn't have to be exact as long as you get the full tileset.  You can use the Snipping Tool option to Snip window contents if you prefer. 
+ We will open in Paint.exe next to precision cut the tileset for import into the Pixel Editor.  Save as PNG into your project GraphicAssets folder.
+### 6.D: Open the new PNG in Paint.exe.  Zoom in to the edges of the snip and copy the exact tileset. 
+![image](https://user-images.githubusercontent.com/19954754/48983710-51b4f180-f0c0-11e8-8a59-f8d2471048e4.png)  
+### 6.E: Paste it into a new Paint file.  Select Resize and change the size in pixels from 256 to 128.  
+### 6.F: Copy the newly shrunken image and create a new paint file (size of 5x5).  Paste it in it should auto-size to 128x128 pixels.  
+### _Note: It is important not to save it during the process above.  Saving before Re-sizing will result in dis-coloring.  Do Steps 6.D & 6.E & 6.F all at once.
+![image](https://user-images.githubusercontent.com/19954754/48983718-77da9180-f0c0-11e8-9549-b36d7f5704d6.png)
+
+### 6.F: Save as 24-bit color BMP.  
+![image](https://user-images.githubusercontent.com/19954754/48983603-d141c100-f0be-11e8-9f92-95fc43f6bae5.png)
+### 6.E: Open the new BMP in the Pixel Editor in NESmaker.  Turn on the 16-pixel grid as shown. 
+![image](https://user-images.githubusercontent.com/19954754/48983779-22eb4b00-f0c1-11e8-9bec-317acc1c3786.png)
+
+
+
+
+
 
 
 
