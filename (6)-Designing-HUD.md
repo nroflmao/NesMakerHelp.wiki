@@ -25,5 +25,30 @@
 ## 7: Add a variable HUD Asset for player health.  Click on the "User Variables" tab and note that "myHealth" is already set up (per the Adventure Module).  
 ![image](https://user-images.githubusercontent.com/19954754/49193857-cc933c00-f34e-11e8-9d78-17351ecfdc51.png)
 
+### 7.A: Click on the "HUD Elements" tab and select Element 2.  Choose "Var Tiles" type and this element should be pre-set to myHealth. Set the Max Value and use the "Full Tile" and "Empty Tile" buttons to choose the tiles for full and empty health.  Use the X and Y to place the tile on the HUD diagram.
+![image](https://user-images.githubusercontent.com/19954754/49194997-488f8300-f353-11e8-89df-4ec52e95636e.png)
+
+## 8: Go back to the Hud Assets Tab and Create static Hud Assets for "Keys" and "Cash".
+### _NOTE: The following steps can be buggy, and if something is not responding/moving/etc then save and reload the project and it should update / work._
+![image](https://user-images.githubusercontent.com/19954754/49195065-8a202e00-f353-11e8-9430-cc39d83f74ae.png)
+### 8.A: Click on the HUD Elements tab and make Element 3 a Hud Asset for Keys and place on HUD:
+![image](https://user-images.githubusercontent.com/19954754/49195139-d4a1aa80-f353-11e8-9743-2294ec311c20.png)
+### 8.B: Set Element 4 to the Number type, it should be hard-coded to myKeys and set place on the HUD:
+![image](https://user-images.githubusercontent.com/19954754/49195178-00249500-f354-11e8-9824-4512331d2bf9.png)
+### 8.C: Set Element 5 to the Number type, it is hardcoded to myMoney and place on the HUD:
+![image](https://user-images.githubusercontent.com/19954754/49195202-16325580-f354-11e8-8c98-e16d1dfba31b.png)
+### 8.D: Set Element 6 to the HUD Asset for Cash and place on the HUD:
+![image](https://user-images.githubusercontent.com/19954754/49195219-2c401600-f354-11e8-953b-8b39739340ad.png)
+
+
+## 9: Click to the User Variables tab and set the initial value for myHealth.
+![image](https://user-images.githubusercontent.com/19954754/49195251-45e15d80-f354-11e8-9e9c-5bb05e2d9349.png)
+
+## 10: Export and Test to check that everything looks good:
+![image](https://user-images.githubusercontent.com/19954754/49195371-d28c1b80-f354-11e8-8a3f-9a0c18817808.png)
+
+
+
+
 
 
