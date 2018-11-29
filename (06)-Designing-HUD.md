@@ -13,6 +13,7 @@
 ### 3.A: Save graphics and overwrite the "HudTiles.bmp" tile in the GraphicAssets.
 
 ## 4: Click on the "HUD & Boxes" in the left pane and then the "Tiles" tab.  Assign the HUD characters to the appropriate sprite in the tile.
+## NOTE: "F5" seems to be hardcoded to expect a "Blank" character for the Text Box.  Ensure that the "F5" position in the tileset is Blank (it is incorrect in the image below)
 ![image](https://user-images.githubusercontent.com/19954754/49192452-23961280-f349-11e8-8f51-937c721197d9.png)
 
 ## 5: Add a static text HUD Asset for player health ("Life").  Click on the "Hud Assets" tab and add a new asset.  Set the Width and Height and use the tiles to create the asset as shown below.
