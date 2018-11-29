@@ -45,6 +45,7 @@
 ![image](https://user-images.githubusercontent.com/19954754/49195251-45e15d80-f354-11e8-9e9c-5bb05e2d9349.png)
 
 ## 10: Export and Test to check that everything looks good:
+(I'm not sure yet why keys and cash show "111")
 ![image](https://user-images.githubusercontent.com/19954754/49195371-d28c1b80-f354-11e8-8a3f-9a0c18817808.png)
 
 
