@@ -27,6 +27,17 @@
 ## 7: Export and test, note that the weapon shows up in the wrong location:
 ![image](https://user-images.githubusercontent.com/19954754/49333391-19178b00-f58c-11e8-8f3a-e43057b85ea1.png)
 
+## 8: Use the Game Object Tab to adjust where the weapon icon shows up:
+![image](https://user-images.githubusercontent.com/19954754/49333534-97752c80-f58e-11e8-97a1-62b7d22ae067.png)
+![image](https://user-images.githubusercontent.com/19954754/49333541-abb92980-f58e-11e8-9cfb-2639e7676985.png)
+
+## 9: My final design had these settings:
+![image](https://user-images.githubusercontent.com/19954754/49333515-436a4800-f58e-11e8-93e7-de6e31279c47.png)
+
+![image](https://user-images.githubusercontent.com/19954754/49333525-74e31380-f58e-11e8-9945-431d727ed43a.png)
+
+
+
 
 
 
