@@ -1,8 +1,10 @@
 
-![image](https://user-images.githubusercontent.com/19954754/49332865-d1403600-f582-11e8-9a2a-2c52f76379af.png)
+[LDA](https://www.c64-wiki.com/wiki/LDA)  
+[BEQ](https://www.c64-wiki.com/wiki/BEQ)  
+[STA](https://www.c64-wiki.com/wiki/STA)  
+[JMP](https://www.c64-wiki.com/wiki/JMP)  
 
-LDA  
-BEQ
+![image](https://user-images.githubusercontent.com/19954754/49332865-d1403600-f582-11e8-9a2a-2c52f76379af.png)
 
 ![image](https://user-images.githubusercontent.com/19954754/49332521-56741c80-f57c-11e8-80bb-93ec499848f9.png)
 
