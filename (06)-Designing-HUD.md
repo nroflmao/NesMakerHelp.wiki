@@ -63,6 +63,9 @@
 ## 13.B: In the example script above, the tile is being drawn in the HUD at the indicated location.  
 ![image](https://user-images.githubusercontent.com/19954754/49332485-866ef000-f57b-11e8-88ec-ec77e379f30a.png)
 
+## 13.C: Below is an example from the NESMaker 4.0.6 tutorial showing how the weapon sprite is drawn in the HUD after receiving it in game.
+![image](https://user-images.githubusercontent.com/19954754/49332736-7a396180-f580-11e8-8569-f5a01e30e4b9.png)
+
 
 
 
