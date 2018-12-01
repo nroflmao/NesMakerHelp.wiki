@@ -49,6 +49,21 @@
 (I'm not sure yet why keys and cash show "111")
 ![image](https://user-images.githubusercontent.com/19954754/49195371-d28c1b80-f354-11e8-8a3f-9a0c18817808.png)
 
+## 11: Adding the weapon / icon brackets 
+![image](https://user-images.githubusercontent.com/19954754/49332174-1873fa00-f576-11e8-8279-59c64da0a976.png)
+
+## 12: Add the Asset into the HUD Elements tab
+## _Note: This part is still really buggy.  Click over to Overworld and back to confirm changes are taking.  Save.  Then reload the project if placement of the HUD Asset doesn't seem to be working.
+![image](https://user-images.githubusercontent.com/19954754/49332228-4279ec00-f577-11e8-89bc-6f197a8df735.png)
+
+## 13: Advanced HUD editing can be done by going into the Project Script Settings Pre-Draw ASM
+![image](https://user-images.githubusercontent.com/19954754/49332403-92a67d80-f57a-11e8-8824-efa6e5b19ad7.png)
+## 13.A: Add the following code to add sprites to the HUD.  The first two hex numbers circled in red are the X, Y location of the Sprite on the hud.  The third number is the tileset coordinate of the sprite (can be found by using PPU viewer in FCEUX). The fourth number is the palette to use.  
+![image](https://user-images.githubusercontent.com/19954754/49332426-d26d6500-f57a-11e8-92a7-6bbb1ce30f9c.png)
+## 13.B: In the example script above, the tile is being drawn in the HUD at the indicated location.  
+![image](https://user-images.githubusercontent.com/19954754/49332485-866ef000-f57b-11e8-88ec-ec77e379f30a.png)
+
+
 
 
 
