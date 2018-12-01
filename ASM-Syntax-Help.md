@@ -1,4 +1,6 @@
 
+![image](https://user-images.githubusercontent.com/19954754/49332865-d1403600-f582-11e8-9a2a-2c52f76379af.png)
+
 LDA  
 BEQ
 
