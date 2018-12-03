@@ -27,6 +27,11 @@ Click on the "Screen Info" button and then the "Day Monsters" tab and select you
 ## _Note: if you try to get the weapon first, the monsters won't appear.  Continue to the next step to see why_
 ![image](https://user-images.githubusercontent.com/19954754/49350647-ba323e80-f67d-11e8-8fda-e20384d9e38a.png)
 
+## 8: Return to the starting screen where the weapon is received.  Click on "Screen Info" and set the Screen Type to something other than "0".  
+![image](https://user-images.githubusercontent.com/19954754/49350739-27de6a80-f67e-11e8-8cb8-dddcec5b7816.png)
+
+_The reason that the monsters disappeared is because the screen types were all set to 0.  Receiving the sword is a "trigger" event that causes the all the screen types of that number to switch to the "Triggered" version of the screen, which does not have any monsters.  By changing the screen type, we trigger only the screens with that screen type.  It is a good idea to keep a notepad of which screens / screentypes as you go so you don't forget which screen type numbers have already been used and where._
+
 
 
 
