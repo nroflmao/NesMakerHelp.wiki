@@ -22,6 +22,11 @@
 ### 7.A: _The game should load in FCEUX and music should play:
 ![image](https://user-images.githubusercontent.com/19954754/48984751-cb9fa780-f0cd-11e8-9a35-82452c5f0590.png)
 
+## Tips:
+* Pressing Arrow keys allow you to navigate to adjoining screens
+* Pressing +/- keys allow you to extend overworld view to adjoining screens.
+* Pressing number keys gives a shortcut to primary tiles (5 goes back to first tile)
+
 
 
 
