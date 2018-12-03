@@ -3,6 +3,13 @@
 [BEQ](https://www.c64-wiki.com/wiki/BEQ)  
 [STA](https://www.c64-wiki.com/wiki/STA)  
 [JMP](https://www.c64-wiki.com/wiki/JMP)  
+[CLC](https://www.c64-wiki.com/wiki/CLC)
+[ADC](https://www.c64-wiki.com/wiki/ADC)
+[CMP](https://www.c64-wiki.com/wiki/CMP)
+[BCS](https://www.c64-wiki.com/wiki/BCS)
+[TXA](https://www.c64-wiki.com/wiki/TXA)  
+[LDX](https://www.c64-wiki.com/wiki/LDX)  
+[ORA](https://www.c64-wiki.com/wiki/ORA)          
 
 ![image](https://user-images.githubusercontent.com/19954754/49332865-d1403600-f582-11e8-9a2a-2c52f76379af.png)
 
