@@ -32,6 +32,8 @@ Click on the "Screen Info" button and then the "Day Monsters" tab and select you
 
 _The reason that the monsters disappeared is because the screen types were all set to 0.  Receiving the sword is a "trigger" event that causes the all the screen types of that number to switch to the "Triggered" version of the screen, which does not have any monsters.  By changing the screen type, we trigger only the screens with that screen type.  It is a good idea to keep a notepad of which screens / screentypes as you go so you don't forget which screen type numbers have already been used and where._
 
+## 8.A: By selecting "Day Triggered" you can see what the screen should look like after the triggered event.  Here it shows the NPC has gone away.  
+![image](https://user-images.githubusercontent.com/19954754/49350847-a935fd00-f67e-11e8-82e1-6cbf2002ee1e.png)
 
 
 
