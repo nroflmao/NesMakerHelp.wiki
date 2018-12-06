@@ -11,4 +11,8 @@
 
 ## 3: Save project (File...Save) in the Projects Folder of nesmaker install
 
+## 4: Import the Adventure Module (Project...Import Project Module then select the AdvenntureModule.MOD from Modules folder)
+
+
+
 
