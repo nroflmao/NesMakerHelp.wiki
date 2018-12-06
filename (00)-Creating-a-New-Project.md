@@ -9,9 +9,11 @@
 ### _Note: must download & install FCEUX first_
 ![image](https://user-images.githubusercontent.com/19954754/48984740-aca11580-f0cd-11e8-9ecb-6799e03b3ec7.png)
 
-## 3: Save project (File...Save) in the Projects Folder of nesmaker install
+## 3: Import the Adventure Module (Project...Import Project Module then select the AdvenntureModule.MOD from Modules folder)
 
-## 4: Import the Adventure Module (Project...Import Project Module then select the AdvenntureModule.MOD from Modules folder)
+## 4: Save project (File...Save) in the Projects Folder of nesmaker install
+
+
 
 
 
